@@ -1,0 +1,31 @@
+# ==========================================
+# 经营简报推送系统 — 依赖清单
+# ==========================================
+# 安装方式: pip install -r requirements.txt
+# ==========================================
+
+pymysql>=1.0.2          # MySQL 数据库驱动
+requests>=2.28.0        # HTTP 请求库（企业微信 Webhook）
+
+# ---------- 配置说明 ----------
+# 1. 复制 config.example.py 为 config.py
+# 2. 填写以下信息到 config.py：
+#
+#    [数据库访问方式]
+#    DB_CONFIG = {
+#        'host': '数据库IP/域名',
+#        'port': ,
+#        'user': '数据库用户名',
+#        'password': '数据库密码',
+#        'database': '你的数据库'
+#    }
+#
+#    [企业微信 Webhook]
+#    WECHAT_WEBHOOK = "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=你的Key"
+#    获取方式：企业微信群 → 群设置 → 群机器人 → 添加 → 复制 Webhook 地址
+#
+#    [餐厅名称]
+#    RESTAURANT_NAME = ""
+#
+# 3. 运行: python daily_report.py
+# ==========================================
